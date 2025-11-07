@@ -1,18 +1,9 @@
-const botao = document.getElementById("botao");
-const p = document.getElementById("contador");
+const botao = document.getElementById("contador");
+const paragrafo = document.getElementById("msg");
+
+let contador = 0;
 
 botao.addEventListener("click", function(){
-    let contador = 0;
-
-    p.textContent = "Contador: " + contador;
-
-    const intervalo = setInterval(() => {
-        contador++;
-        p.textContent = "Contador: " + contador;
-
-        if(contador === 10){
-            clearInterval(intervalo);
-        }
-        
-    }, 1000);
+    contador++;
+    paragrafo.textContent = `Você clicou ${contador} vezes!`;
 })

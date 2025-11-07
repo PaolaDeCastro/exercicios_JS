@@ -1,15 +1,12 @@
-const nome = document.getElementById("nome");
-const botao = document.getElementById("btnEnviar");
-const p = document.getElementById("mensagem");
+const imagem = document.getElementById("imagem");
 
-botao.addEventListener("click", function(){
-    const nomeDigitado = nome.value.trim();
+const imagem1 = "mario1.png";
+const imagem2 = "mario2.png";
 
-    if(nomeDigitado === ""){
-        p.textContent = "preencha o campo!";
-        p.style.color = "red";
+imagem.addEventListener("click", function(){
+    if(imagem.src.includes(imagem1)){
+        imagem.src = imagem2;
     }else{
-        p.textContent = "Olá, " + nome + "!";
-        p.style.color = "green";
+        imagem.src = imagem1;
     }
-})
+});
